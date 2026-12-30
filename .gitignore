@@ -1,0 +1,25 @@
+# Public repo: everything is ignored unless it is source code listed here.
+# Photos, real footage, voice recordings and rendered films stay local.
+*
+!*/
+!.gitignore
+!README.md
+!*.js
+!*.py
+!*.sh
+!*.html
+!*.json
+!*.woff2
+!*/fonts
+node_modules
+.env*
+/ali_maryam_popup/old_v1/
+logs*/
+tmp/
+out*/
+test*/
+rev/
+# Names a family member in full: local until the owner decides
+/ali_maryam_popup/caps.js
+# Reads this session's private tool output
+/ali_maryam_knit/fetch.py

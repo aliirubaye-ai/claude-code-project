@@ -1,0 +1,6 @@
+<body style="margin:0;background:#8aa39b"><script type="module">
+import {Puppet} from './puppet.js';
+const L=[['ali','grey',{smile:.4}],['ali','orange',{hx:.8,smile:.9,open:.6,armR:{x:200,y:80,hand:'open'}}],['ali','blazer',{hx:-.6,brow:.8,open:.3,smile:.1,armL:{x:-40,y:230,hand:'rest'}}],['ali','selfie',{smile:.8,squint:.7}],
+['mar','mblack',{smile:.5}],['mar','mbeige',{hx:-.8,smile:.7,open:.5,armL:{x:-240,y:150,hand:'point'}}],['mar','mrose',{smile:.9,blink:1}],['mom','mom',{hx:.5,open:.4}],['dad','dad',{smile:.2}],['ydad','ydad',{hx:.6}],['yfal','yfal',{hx:-.6,smile:.8}],['kali','kali',{smile:.7}],['kmar','kmar',{smile:.8,open:.3}],['kmar','kmar',{back:1,armR:{x:80,y:0}}]];
+for(const[k,f,p]of L){const u=new Puppet(k,f,{res:.6});document.body.append(u.draw(p));}
+window.ready=1</script></body>
